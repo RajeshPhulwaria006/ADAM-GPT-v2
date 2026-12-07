@@ -1,4 +1,4 @@
-# My GPT — Built from Scratch
+# ADAM-GPT-v2 — Built from Scratch
 
 > Assembled from the NeetCode ML course on [NeetCode.io](https://neetcode.io)
 > Built by **Rajesh Phulwaria** on December 7, 2026
