@@ -1,4 +1,13 @@
-# ADAM-GPT-v2 — Built from Scratch
+<div align="center">
+    
+<h1>ADAM-GPT-v2</h1>
+<h2>Artificially Designed Autonomous Mind</h2>
+<p><b>Building a GPT-style language model from the ground up using PyTorch, tokenization, and a transparent training pipeline.</b></p>
+
+[![Hugging Face](https://img.shields.io/badge/🤗-HuggingFace-yellow)](https://huggingface.co/Rajesh15phulwaria/adam-gpt1.5M)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+
+</div>
 
 > Assembled from the NeetCode ML course on [NeetCode.io](https://neetcode.io)
 > Built by **Rajesh Phulwaria** on December 7, 2026
