@@ -2,7 +2,7 @@
     
 <h1>ADAM-GPT-v2</h1>
 <h2>Artificially Designed Autonomous Mind</h2>
-<p><b>Building a GPT-style language model from the ground up using PyTorch, tokenization, and a transparent training pipeline.</b></p>
+<p><b>Visit version 1: <a href='https://github.com/RajeshPhulwaria006/ADAM'>ADAM-GPT-v1</a></b></p>
 
 [![Hugging Face](https://img.shields.io/badge/🤗-HuggingFace-yellow)](https://huggingface.co/Rajesh15phulwaria/adam-gpt1.5M)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
