@@ -13,7 +13,8 @@ class Solution:
         # Forward: z = dot(x, w) + b, y_hat = sigmoid(z)
         # Loss: L = 0.5 * (y_hat - y_true)^2  -- not needed when you already have derivatives
         # Return: (dL_dw rounded to 5 decimals, dL_db rounded to 5 decimals)
-        y_hat = 1 / (1 + np.exp(-(x @ w + b)))
+        z = x @ w + b
+        y_hat = 1 / (1 + np.exp(-z))
         
         grad_w = (y_hat - y_true) * y_hat * (1 - y_hat) * x
         grad_b = (y_hat - y_true) * y_hat * (1 - y_hat)
