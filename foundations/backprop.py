@@ -4,9 +4,6 @@ from typing import Tuple
 
 
 class Solution:
-    def sigmoid(self, z):
-        return 1 / (1 + np.exp(-z))
-
     def backward(self, x: NDArray[np.float64], w: NDArray[np.float64], b: float, y_true: float) -> Tuple[NDArray[np.float64], float]:
         # x: 1D input array
         # w: 1D weight array
@@ -17,8 +14,7 @@ class Solution:
         # Loss: L = 0.5 * (y_hat - y_true)^2
         # Return: (dL_dw rounded to 5 decimals, dL_db rounded to 5 decimals)
         z = x @ w + b
-        y_hat = self.sigmoid(z)
-        loss = 0.5 * (y_hat - y_true)**2
+        y_hat = 1 / (1 + np.exp(-z))
         
         grad_w = (y_hat - y_true) * y_hat * (1 - y_hat) * x
         grad_b = (y_hat - y_true) * y_hat * (1 - y_hat)
