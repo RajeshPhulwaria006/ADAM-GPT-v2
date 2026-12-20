@@ -12,5 +12,6 @@ class Solution:
         # Scale and shift: out = gamma * x_hat + beta
         # return np.round(your_answer, 5)
         eps = 1e-5
-        x_hat = (x - x.mean()) / np.sqrt(x.var() + eps)
+        var = np.std(x)**2
+        x_hat = (x - x.mean()) / np.sqrt(var + eps)
         return np.round(gamma * x_hat + beta, 5)
