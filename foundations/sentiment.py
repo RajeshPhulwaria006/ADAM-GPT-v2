@@ -16,10 +16,10 @@ class Solution(nn.Module):
         # but you should average it into a B, embed_dim tensor before using the Linear layer
 
         # Return a B, 1 tensor and round to 4 decimal places
-        x = self.embedding(x)
-        x = torch.mean(x, dim=1)
-        x = self.layer(x)
-        x = self.sigmoid(x)
-        return torch.round(x * 10000) / 10000
+        embed = self.embedding(x)
+        avg_embed = torch.mean(embed, dim=1)
+        output = self.layer(avg_embed)
+        output = self.sigmoid(output)
+        return torch.round(output, decimals=4)
 
 
